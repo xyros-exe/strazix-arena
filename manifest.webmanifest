@@ -1,0 +1,10 @@
+{
+  "name": "STRAZIX ARENA",
+  "short_name": "STRAZIX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#0b0d12",
+  "description": "Free Fire tournament management by STRAZIX Esports",
+  "icons": []
+}
